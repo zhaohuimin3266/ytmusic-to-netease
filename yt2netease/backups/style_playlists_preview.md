@@ -1,0 +1,271 @@
+# Daily Mix 风格拆分预览
+
+## Phonk / 抖音向（38 首）
+- 红线 - 邹沛沛, Pank
+- 玫瑰窃贼 - 柳爽
+- КАМИН (Sped up) - kobzx2z, Aunker
+- 红豆 - 徐泽（要不要买菜）
+- 下山 - 徐泽（要不要买菜）
+- 无尽幸福 - 凌晨一点的莱茵猫, 二乘
+- never meant to hurt you - Demxntia
+- Stardust - Dan Bravo, J.O.Y
+- Wasted Nightcore - Arda INC., eeymwnn
+- People Is Different - Djkvido
+- 燕无歇 - 蒋雪儿Snow.J
+- Without You (The Flight) - Skyper, kobzx2z
+- Tumblr Girls - kobzx2z, mikeeysmind
+- midnight (slowed) - kobzx2z, Red Luna
+- midnight - kobzx2z, Red Luna
+- love getting high (slowed & reverb) - kobzx2z
+- love getting high - kobzx2z
+- you broke my heart (instrumental) - kobzx2z, Myla
+- you broke my heart - kobzx2z, Myla
+- only you. - kobzx2z
+- 是想你的声音啊2024 - 制造热搜, 果妹, 江偌绮（傲七爷）, Aioz
+- Montagem Nada Tropica (Slowed + Reverb) - Eternxlkz
+- 沉溺 (你让我的心不再结冰） - 邹沛沛, Pank
+- 西湖水 - Udigg, CashTrippy, mac ova seas, 李大奔BENZO
+- 浆果 - TINY7
+- Lost Soul - NBSPLV
+- i walk this earth all by myself - EKKSTACY
+- E個人MOMO的想念你 - Xinz
+- 错位时空 - 艾辰
+- Lost Soul (remix2) - NBSPLV
+- 莫妮卡 - 柳爽
+- 夏日回音 - 柳爽
+- 光·白 - 柳爽
+- Move Up (Lost Gravity) - Mr. Polska
+- Kamin - EMIN, JONY
+- 高米店南 - 柳爽
+- 陈逸伦的解放西 - 柳爽
+- Moonlit Dream - DLSS, shell
+
+## 华语说唱（36 首）
+- 雪 Distance - Capper, 罗言
+- 遇见 - Juice Boy
+- 花花公子 - 马思唯, step.jad依加, Higher Brothers
+- 苦茶子 - Starling8, DRODUMANA, FIVESTAR
+- 少年维持着烦恼 - 蛋堡
+- 沦陷 - 贾格JuggShots
+- 狂恋 - GALI, 万妮达Vinida Weng
+- 冷战 - TizzyT, 万妮达Vinida Weng
+- Hey KONG - KEY.L刘聪, c0de731
+- Without You(DZ&PS￥.P)[Prod.Breezy] - Higher Brothers
+- 别问很可怕 - J. Sheon
+- 失去控制 Lose control (feat. KnowKnow) - PSY.P, Higher Brothers, KnowKnow
+- 我们都有问题 feat. N.CHEN - 蛋堡
+- 史诗 - 蛋堡
+- 过程 - 蛋堡
+- 关于小熊 - 蛋堡
+- Star Crossing Night (feat. GALI) - 徐明浩, GALI
+- 偷偷 (feat. 阎韦伶) - 蛋堡, 阎韦伶
+- 收敛水 - 蛋堡
+- 热水澡 - 蛋堡
+- 写一首歌 feat. 方大同 - 蛋堡, 方大同
+- 外面有点冷 feat. 蛋堡 Soft Lipa - 国蛋, 蛋堡
+- 算了 - 万妮达Vinida Weng
+- Coco Elva Tia - 马思唯, JZlee
+- Promise - HARIKIRI, 马思唯, 朴宰范
+- Pluggnsex - 黄格雷, THOME
+- Pull Up - MC HotDog 热狗, 马思唯, KnowKnow
+- Midsummer Madness 20 (feat. Joji, Rich Brian, Higher Brothers & AUGUST 08) - 88rising, Danny Ocean, Joji, Rich Brian, Higher Brothers, AUGUST 08
+- W.T.F (WAY TOO FAST) - 马伯骞Victor Ma, 黄子韬, YOUNG13DBABY
+- I Want You - 蛋堡
+- 阿司匹林 - 王以太
+- 危险派对 - 王以太, 刘至佳
+- Tequila Sunrise (feat. AUGUST 08 & Goldlink) - 88rising, 王嘉尔, Higher Brothers, AUGUST 08, GoldLink
+- Hit the Rhyme - 蛋堡
+- Winter Sweet - 蛋堡
+- Midsummer Madness - 88rising, Higher Brothers, Rich Brian, Joji, AUGUST 08
+
+## 华语乐队→Somewhere Only We Know（39 首）
+- 你要如何，我们就如何 - 康姆士COM'Z
+- 我是一只鱼 - 落日飞车
+- 艾蜜莉 - 回春丹
+- 象牙舟 - 傻子与白痴
+- 旅行的意义 - 陈绮贞
+- 西湖 - 痛仰乐队
+- 降雨机率 - 甜約翰 Sweet John
+- 鲜花 - 回春丹
+- 马 - 福禄寿FloruitShow
+- 我用什么把你留住 - 福禄寿FloruitShow
+- 火车驶向云外，梦安魂于九霄 - 刺猬
+- HoydeA - 傻子与白痴
+- 床 - 草东没有派对
+- 大风吹 - 草东没有派对
+- 生之响往 - 刺猬
+- 鬼 - 草东没有派对
+- 山雀 - 万能青年旅店
+- 烂泥 - 草东没有派对
+- 我想要占据你 - 告五人
+- 醉后喜欢我 - icyball 冰球乐团
+- 我喜欢上你时的内心活动 - 陈绮贞
+- Dear Mary - 悶餅MOONBAND
+- My Jinji - 落日飞车
+- 能不能和我留在台北（陪我几天） - icyball 冰球乐团
+- 364 - She Her Her Hers
+- 出山 - 花粥, 王胜娚
+- 活该 - 徐真真, 花粥
+- 在想你的夜我告诉自己 - 银河快递
+- 梦特别娇 - 回春丹
+- 正义 - 回春丹
+- HAVE A NICE DAY - 魏如萱
+- 大石碎胸口 - 万能青年旅店
+- 夏日漱石 (Summer Cozy Rock) - 橘子海 (Orange Ocean)
+- 有暖气 (You Nuan Chi) - 橘子海 (Orange Ocean)
+- 你的城市 - 声音玩具
+- 杀死那个石家庄人 - 万能青年旅店
+- 秦皇岛 - 万能青年旅店
+- 香格里拉 - 魏如萱
+- Episode 33 - She Her Her Hers
+
+## 欧美说唱（89 首）
+- Thang For You - Rylo Rodriguez, NoCap
+- Fair Trade - Drake, Travis Scott
+- No Guidance - Chris Brown, Drake
+- Open Arms - SZA, Travis Scott
+- Knife Talk - Drake, 21 Savage, Project Pat
+- No Limit - G-Eazy, A$AP Rocky, Cardi B
+- All My Life - Lil Durk, J. Cole
+- Leave Em Alone - Quality Control, Layton Greene, Lil Baby, City Girls, PnB Rock
+- GREECE - DJ Khaled, Drake
+- Hurricane - Kanye West, The Weeknd, Lil Baby
+- One Dance - Drake, WizKid, Kyla
+- All The Stars - Kendrick Lamar, SZA
+- FIELD TRIP - ¥$, Kanye West, Ty Dolla $ign
+- Mood Swings - Pop Smoke, Lil Tjay
+- act ii: date @ 8 (feat. Drake) [remix] - 4batz, Drake
+- Mrs. Officer - Lil Wayne, Bobby V, Kidd Kidd
+- Best Friend (feat. Doja Cat, Jamie & CHANMINA) [Remix] - Saweetie, Doja Cat, JAMIE, ちゃんみな
+- Ruthless - Lil Tjay, Jay Critch
+- Cravin - DaniLeigh, G-Eazy
+- Price Tag - Jessie J, B.o.B
+- Like That - Doja Cat, Gucci Mane
+- Ice On My Baby (Remix) - Yung Bleu, Kevin Gates
+- Popular (From The Idol Vol. 1 (Music from the HBO Original Series)) - The Weeknd, Playboi Carti, Madonna
+- Boss Tycoon - G-Eazy, Kossisko, Slimmy B
+- Double Fantasy - The Weeknd, Future
+- Stan - Eminem, Dido
+- SAD! - XXXTENTACION
+- Famous - Kanye West, Rihanna
+- Sex Sounds - Lil Tjay
+- Chicago Freestyle - Drake, GIVĒON
+- 3:15 (Breathe) - Russ
+- death bed (coffee for your head) - Powfu, beabadoobee
+- In The Shadow Of The Sun - Professor Green
+- Inside Outside - Connor Price
+- Try Me - Lil Mosey
+- Chosen (feat. Ty Dolla $ign) - Blxst, Tyga, Ty Dolla $ign
+- 223's (feat. 9lokknine) - YNW Melly, 9lokknine
+- Favorite Song - Toosii
+- Top Off - Gunna
+- Whisper My Name - Drake
+- What Did I Miss? - Drake
+- GO - The Kid LAROI, Juice WRLD
+- Self Love (Spider-Man: Across the Spider-Verse) - Metro Boomin, Coi Leray
+- COMË N GO - Yeat
+- YOSEMITE - Travis Scott
+- Never Is Enough - iann dior
+- PIMMIE'S DILEMMA - Pimmie, PARTYNEXTDOOR, Drake
+- Dilemma feat Kelly Rowland - Nelly
+- LuvisDrug - CashTrippy, KKECHO
+- Mindcraft - Futuristic
+- Time Flies - Drake
+- Ric Flair Drip - Offset, Metro Boomin
+- Let Go - Beau Young Prince
+- changes - XXXTENTACION
+- Psycho, Pt. 2 - Russ
+- Late At Night - Roddy Ricch
+- Old Town Road - Lil Nas X
+- Red Moon - Lil Uzi Vert
+- Low (feat. T-Pain) - Flo Rida, T-Pain
+- 20 Min - Lil Uzi Vert
+- Heart In Pieces - Future, Lil Uzi Vert
+- Calling My Phone - Lil Tjay, 6LACK
+- Antisocial - Ed Sheeran, Travis Scott
+- What You Know Bout Love - Pop Smoke
+- Calm Down - Rema, Selena Gomez
+- STAR WALKIN' (League of Legends Worlds Anthem) - Lil Nas X
+- Lightskin Lil Wayne - Tyga
+- Ice On My Baby - Yung Bleu
+- luther - Kendrick Lamar, SZA
+- All to Myself - Future, Metro Boomin, The Weeknd
+- Creepin' (Remix) - Puff Daddy, Metro Boomin, The Weeknd, 21 Savage
+- We Still Don't Trust You - Future, Metro Boomin, The Weeknd
+- Smile - Juice WRLD, The Weeknd
+- RATHER LIE - Playboi Carti, The Weeknd
+- Pray For Me - The Weeknd, Kendrick Lamar
+- Creepin' - Metro Boomin, The Weeknd, 21 Savage
+- You Right - Doja Cat, The Weeknd
+- Timeless - The Weeknd, Playboi Carti
+- Agora Hills - Doja Cat
+- Say So - Doja Cat
+- Trance - Metro Boomin, Travis Scott, Young Thug
+- Nothin' On You (feat. Bruno Mars) - B.o.B, Bruno Mars
+- Redbone - Childish Gambino
+- Best Friend (feat. Doja Cat) - Saweetie, Doja Cat
+- redrum - 21 Savage
+- DIE TRYING - PARTYNEXTDOOR, Drake, Yebba
+- Flashing Lights - Kanye West, Dwele
+- Chill Bae - Lil Uzi Vert
+- Moonlight - XXXTENTACION
+
+## R&B（58 首）
+- Love Songs - kaash paige
+- Don't Check On Me - Chris Brown, Justin Bieber, Ink
+- Stuck With Me - Tinashe, Little Dragon
+- Snooze (Acoustic) - SZA, Justin Bieber
+- Can We Kiss Forever? - Kina
+- Sin City - Black Atlass
+- Saturday Nights - Khalid
+- Little Things - Ella Mai
+- The Weekend - SZA
+- The Weekend (Funk Wav Remix) - SZA, Calvin Harris
+- Résumé - Jenevieve
+- Kickin’ Back - Mila J
+- Back Right With You - Shade Jenifer
+- Want You - Clara La San
+- Too Late - SZA
+- Made For Me - Muni Long
+- White Ferrari - Frank Ocean
+- Bitter - Jahkoy
+- I Hate U - SZA
+- If I Ain't Got You - Alicia Keys
+- Deeper - Kiana Ledé
+- EX - Kiana Ledé
+- Folded - Kehlani
+- HEARTBREAK ANNIVERSARY - GIVĒON
+- None For You. - Kiana Ledé
+- Cross The Line - Shade Jenifer
+- like i need u - keshi
+- Under The Influence - Chris Brown
+- Please Don't Fall In Love With Me - Khalid
+- Nobody Gets Me - SZA
+- M a k e I t T o T h e M o r n i n g - PARTYNEXTDOOR
+- Cool - Daniel Caesar
+- Soft Spot - keshi
+- FOREVER - Jessie Reyez, 6LACK
+- WANTCHU - keshi
+- LIMBO - keshi
+- Amor De Verano - A.CHAL
+- UNDERSTAND - keshi
+- beside you - keshi
+- Fallin' Out - Keyshia Cole
+- Brown Eyes - Destiny's Child
+- So Sick - Ne-Yo
+- 2 soon - keshi
+- Know Better - Tinashe
+- What Would U Do - Haley Smalls
+- Say - keshi
+- Bodies - keshi
+- Chamomile - Jeff Bernat
+- With Him - Babyface
+- Mad Sexy Cool - Babyface
+- Julie. - Gallant
+- What You Won't Do for Love - Bobby Caldwell
+- NOT FAIR - Leon Thomas
+- In the Chair - Odeal
+- Low - SZA
+- Snooze - SZA
+- Kill Bill - SZA
+- What Do I Do - SZA

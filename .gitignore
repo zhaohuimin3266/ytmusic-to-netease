@@ -1,0 +1,6 @@
+browser.json
+oauth.json
+headers.txt
+*.curl.txt
+__pycache__/
+.DS_Store
